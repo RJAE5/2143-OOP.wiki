@@ -4,18 +4,18 @@ This wiki breaks down terms and concepts that were learned in CMPS 2143 - OOP wi
 
 ## Overview
 
-[**Abstract Classes and Interfaces**](./abstract_and_interfaces)
+### [**Abstract Classes and Interfaces**](./../abstract_and_interfaces)
 > 
 
-[**Abstraction**](./abstraction)
+### [**Abstraction**](./abstraction)
 >
 
-[**Access Modifiers**](./access_modifiers)
+### [**Access Modifiers**](./access_modifiers)
 >
 
-[**Attributes**](./attributes)
+### [**Attributes**](./attributes)
 >
 
-[**Class Variable**](./class_variable)
+### [**Class Variable**](./class_variable)
 >
 
