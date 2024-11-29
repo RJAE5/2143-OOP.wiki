@@ -4,7 +4,7 @@ This wiki breaks down terms and concepts that were learned in CMPS 2143 - OOP wi
 
 ## Overview
 
-### [**Abstract Classes and Interfaces**](./../abstract-classes-and-interfaces)
+### [**Abstract Classes and Interfaces**](./../Abstract-Classes-and-Interfaces)
 > 
 
 ### [**Abstraction**](./abstraction)
