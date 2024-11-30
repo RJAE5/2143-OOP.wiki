@@ -9,9 +9,6 @@ Abstraction is the concept of hiding all unnecessary items and making the surfac
 ### Example
 In this class representing a vehicle, abstraction is used via hiding the unnecessary items from the owner, who does not really need to know the piston count or the factory where the vehicle was assembled. However, the owner most definitely should know things such as the company, model, and color of their car.
 ```cpp
-#include<iostream>
-using namespace std;
-
 class Vehicle
 {
 private:
