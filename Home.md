@@ -1,21 +1,122 @@
-### Welcome to the 2143-OOP wiki!
+Welcome to the 2143-OOP wiki!
 
-This wiki breaks down terms and concepts that were learned in CMPS 2143 - OOP with definitions and examples. 
+This wiki breaks down terms and concepts that were learned in CMPS 2143 - OOP with simple definitions. Each term has an associated page which dives into exceptional detail on the term with relevant examples. 
 
 ## Overview
 
-### [**Abstract Classes and Interfaces**](./Abstract-Classes-and-Interfaces)
-> 
+### [**Abstract Class:**](./Abstract-Class)
+> A type of [class](./Class) that contains at least one pure virtual function and cannot be instantiated directly.
 
-### [**Abstraction**](./abstraction)
+### [**Abstraction:**](./Abstraction)
+> The concept of displaying only essential information and ignoring irrelevant details.
+
+### [**Access Modifiers:**](./Access-Modifiers)
+> Keywords that set the accessibility of class members, such as `private`, `protected`, and `public`.
+
+### [**Attributes:**](./Attributes)
+> Specific values stored for each class variable within each instance of a [class](./Class). These are specific to only that instance.
+
+### [**Class:**](./Class)
+> A definition for a custom data type that bundles multiple data types with functions. A class can be instantiated to create one or multiple [objects](./Object) within a program.
+
+### [**Class Variable:**](./Class-Variable)
+> Variables in a class declared using the [static keyword](./Static-Keyword), which exist independently of instances of the class, and are shared across all instances
+
+### [**Collections:**](./Collections)
+> Data structures or containers that hold multiple elements, typically of the same type.
+
+### [**Composition:**](./Composition)
+> The use of an object of one class as a member of another class, indicating a "has-a" relationship.
+
+### [**Constructors and Destructors:**](./Constructors-and-Destructors)
+> Special member functions executed when an object is created or destroyed.
+
+### [**Design Patterns:**](./Design-Patterns)
+> Styles of programming using OOP to help solve problems in a flexible and efficient way (i.e. Singleton, Factory, Observer, Decorator, etc.)
+
+### [**Encapsulation:**](./Encapsulation)
+> The bundling of data (attributes) and methods (functions) that operate on the data, restricting access to some of the object’s components.
+
+### [**Exception Handling:**](./Exception-Handling)
+> The concept of stopping errors from fatally ending your program, typically consisting of the steps "try", "catch", and "throw".
+
+### [**File I/O:**](./File-IO)
+> The concept of reading in from and outputting to a file
+
+### [**Friend Keyword:**](./Friend-Keyword)
+> A keyword that allows specific functions to access private attributes of an object
+
+### [**Generics and Templates:**](./Generics-and-Templates)
+> The idea of letting different types (including user-defined ones) be used as parameters to [methods](./method), classes, and [interfaces](./interface).
+
+### [**Inheritance:**](./Inheritance)
+> The mechanism by which one class (derived class) inherits the properties and behaviors of another class (base class).
+
+### [**Instance Variable:**](./Instance-Variable)
+> A variable declared within a class but outside of constructors or methods. This can be unique to each instance of the class.
+
+### [**Interface:**](./Interface)
+> A class containing only pure virtual functions.
+
+### [**Iterator:**](./Iterator)
+> A variable to be used in a loop which goes over each object within a container, or the built-in iterator for each C++ STL container which automatically matches the type of container.
+
+### [**Member Variable:**](./Member-Variable)
+> The variables declared within a class that are accessible to all methods of that class as well as derived classes. These represent what instances of a class can hold.
+
+### [**Memory Management:**](./Memory-Management)
+> Dynamically allocating and removing memory during program runtime via the use of `new` and `delete` keywords.
+
+### [**Method:**](./Method)
+> A function within a class that operates on attributes of a specific instance or accomplishes background work.
+
+### [**Object:**](./Object)
+> An instance of a class that has state.
+
+### [**Object Relationships:**](./Object-Relationships)
+> Association, aggregation, composition
+
+### [**Object-Oriented Design Principles:**](./Object-Oriented-Design-Principles)
+> The broad list of concepts and principles which define object-oriented programming.
+
+### [**Operator Overloading:**](./Operator-Overloading)
+> The ability to define or alter the behavior of operators (e.g., `+`, `-`) for user-defined types.
+
+### [**Overloading:**](./Overloading)
+> Providing multiple definitions for the same function name, distinguished by parameter types or numbers.
+
+### [**Polymorphism:**](./Polymorphism)
+> The ability of different classes to be treated as instances of the same class through inheritance, typically realized through function overriding.
+
+### [**Private Keyword:**](./Private-Keyword)
+> A member that is only accessible within the class it is declared.
+
+### [**Protected Keyword:**](./Protected-Keyword)
+> A member that is inaccessible from outside the class but accessible by derived classes and friend classes.
+
+### [**Public Keyword:**](./Public-Keyword)
+> A member that is accessible from any other part of the program.
+
+### [**SOLID Principles:**](./SOLID-Principles)
+> The 5 main OOP principles:
+* Single-Responsibility Principle
+* Open-Closed Principle
+* Liskov Substitution Principle
+* Interface Segregation Principle
+* Dependency Inversion Principle
+
+### [**Static Keyword:**](./Static-Keyword)
 >
 
-### [**Access Modifiers**](./access_modifiers)
+### [**Testing in OOP:**](./Testing-in-OOP)
 >
 
-### [**Attributes**](./attributes)
+### [**UML Diagrams:**](./UML-Diagrams)
 >
 
-### [**Class Variable**](./class_variable)
+### [**Virtual Keyword:**](./Virtual-Keyword)
 >
+
+
+
 
