@@ -89,13 +89,13 @@ This wiki breaks down terms and concepts that were learned in CMPS 2143 - OOP wi
 > The ability of different classes to be treated as instances of the same class through inheritance, typically realized through function overriding.
 
 ### [**Private Keyword:**](./Private-Keyword)
-> A member that is only accessible within the class it is declared.
+> An access specifier that makes a member within a class that is only accessible within the class it is declared.
 
 ### [**Protected Keyword:**](./Protected-Keyword)
-> A member that is inaccessible from outside the class but accessible by derived classes and friend classes.
+> An access specifier that makes a member within a class inaccessible from outside the class but accessible by derived classes and friend classes.
 
 ### [**Public Keyword:**](./Public-Keyword)
-> A member that is accessible from any other part of the program.
+> An access specifier that makes a member within a class accessible from any other part of the program.
 
 ### [**SOLID Principles:**](./SOLID-Principles)
 > The 5 main OOP principles:
@@ -106,16 +106,16 @@ This wiki breaks down terms and concepts that were learned in CMPS 2143 - OOP wi
 * Dependency Inversion Principle
 
 ### [**Static Keyword:**](./Static-Keyword)
->
+> Used to initialize a variable only once and keeps the variable local.
 
 ### [**Testing in OOP:**](./Testing-in-OOP)
->
+> The process to ensure all of the objects interact with one another as they should.
 
 ### [**UML Diagrams:**](./UML-Diagrams)
->
+> A way of visualizing systems and software simply via the use of Unified Modeling Language (UML)
 
 ### [**Virtual Keyword:**](./Virtual-Keyword)
->
+> A way of allowing a function to be redefined or overridden in a derived class.
 
 
 
