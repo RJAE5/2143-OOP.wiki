@@ -1,5 +1,5 @@
 ## Abstract Class
-Within C++ OOP, abstract classes are a special type of [class](./Class) that are made by having at least one pure virtual function. That is, where a member function begins with the [virtual keyword](./Virtual-Keyword) and has a null function body. This is accomplished by setting the function definition equal to zero. However, not all of the functions can be pure virtual as that is considered an [interface](./Interface).
+Within C++ OOP, **abstract classes** are a special type of [class](./Class) that are made by having at least one pure virtual function. That is, where a member function begins with the [virtual keyword](./Virtual-Keyword) and has a null function body. This is accomplished by setting the function definition equal to zero. However, not all of the functions can be pure virtual as that is considered an [interface](./Interface).
 
 ### Example
 
