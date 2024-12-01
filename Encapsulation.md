@@ -16,3 +16,4 @@ See [Class](./Class).
 ### _**Sources:**_
 1) https://www.geeksforgeeks.org/encapsulation-in-cpp/
 2) https://www.programiz.com/cpp-programming/encapsulation
+3) https://scaler.com/topics/images/member-functions-in-encapsulation.webp
