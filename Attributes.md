@@ -1,6 +1,6 @@
 ## Attributes
 
-One of the main points of [encapsulation](./Encapsulation) is bundling different types of items together into one container. These different types of items are known as **attributes** when using a [class](./Class) to accomplish encapsulation. Attributes can range from primitive types to other abstract data types (ADT). Each [object](./Object) has their own set of attributes which they manage known as [instance variables](./Instance-Variable), unless the attribute was declared using the [static keyword](./Static-Keyword), in which case the attribute is a single value shared and managed by all instances, known as a [class variable](./Class-Variable).
+One of the main points of [encapsulation](./Encapsulation) is bundling different types of items together into one container. These different types of items are known as **attributes** (AKA Member Variables) when using a [class](./Class) to accomplish encapsulation. Attributes can range from primitive types to other abstract data types (ADT). Each [object](./Object) has their own set of attributes which they manage known as [instance variables](./Instance-Variable), unless the attribute was declared using the [static keyword](./Static-Keyword), in which case the attribute is a single value shared and managed by all instances, known as a [class variable](./Class-Variable).
 
 ### Example
 ```cpp
