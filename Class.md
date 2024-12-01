@@ -38,6 +38,8 @@ public:  // These can be called from anywhere in the program
 * Instantiating a class by using the data type makes an [object](./Object) which will have it's own set of attributes attached with it. 
 * There are many types of classes, such as [abstract](./Abstract-Class), [interfaces](./Interface), and [concrete classes](./Concrete-Class)
 * Classes can [inherit](./Inheritance) from other classes which allows derived classes to access methods and attributes from the base class
+* The default access level of a class is `private`, subsequently, beginning the main body of a class with `private:` is redundant.
+     * This is contrary to a struct where the default access level is `public`.
 
 ### _**Sources:**_
 1) https://www.w3schools.com/cpp/cpp_classes.asp
