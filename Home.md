@@ -14,7 +14,7 @@ This wiki breaks down terms and concepts that were learned in CMPS 2143 - OOP wi
 > Keywords that set the accessibility of class members, such as `private`, `protected`, and `public`.
 
 ### [**Attributes:**](./Attributes)
-> Specific values stored for each class variable within each instance of a [class](./Class). These are specific to only that instance.
+> Specific values stored for each encapsulated item within a [class](./Class). Each instance of the class gets a set of these attributes to manage.
 
 ### [**Class:**](./Class)
 > A definition for a custom data type that bundles multiple data types with functions. A class can be instantiated to create one or multiple [objects](./Object) within a program.
@@ -56,7 +56,7 @@ This wiki breaks down terms and concepts that were learned in CMPS 2143 - OOP wi
 > The mechanism by which one class (derived class) inherits the properties and behaviors of another class (base class).
 
 ### [**Instance Variable:**](./Instance-Variable)
-> A variable declared within a class but outside of constructors or methods. This can be unique to each instance of the class.
+> The unique set of [attributes](./Attributes) that the instance of a class gets to manage.
 
 ### [**Interface:**](./Interface)
 > A class containing only pure virtual functions.
