@@ -37,6 +37,9 @@ This wiki breaks down terms and concepts that were learned in CMPS 2143 - OOP wi
 ### [**Design Patterns:**](./Design-Patterns)
 > Styles of programming using OOP to help solve problems in a flexible and efficient way (i.e. Singleton, Factory, Observer, Decorator, etc.)
 
+### [**Diamond Problem**](./Diamond-Problem)
+> An issue encountered when using hybrid [inheritance](./Inheritance) that leads to ambiguity on which method to use from which classes.
+
 ### [**Encapsulation:**](./Encapsulation)
 > The bundling of data (attributes) and methods (functions) that operate on the data, restricting access to some of the object’s components.
 
@@ -64,8 +67,8 @@ This wiki breaks down terms and concepts that were learned in CMPS 2143 - OOP wi
 ### [**Iterator:**](./Iterator)
 > A variable to be used in a loop which goes over each object within a container, or the built-in iterator for each C++ STL container which automatically matches the type of container.
 
-### [**Member Variable:**](./Member-Variable)
-> The variables declared within a class that are accessible to all methods of that class as well as derived classes. These represent what instances of a class can hold.
+### [**Member Variable:**](./Attributes)
+> The variables declared within a class that are accessible to all methods of that class as well as derived classes. These represent what instances of a class can hold (AKA [attributes](./Attributes)).
 
 ### [**Memory Management:**](./Memory-Management)
 > Dynamically allocating and removing memory during program runtime via the use of `new` and `delete` keywords.
