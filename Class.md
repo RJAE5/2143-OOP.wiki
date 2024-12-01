@@ -35,7 +35,7 @@ public:  // These can be called from anywhere in the program
 ```
 
 ### Important Notes
-* Instantiating a class by using the data type makes an [object](./object) which will have it's own set of attributes attached with it. 
+* Instantiating a class by using the data type makes an [object](./Object) which will have it's own set of attributes attached with it. 
 * There are many types of classes, such as [abstract](./Abstract-Class), [interfaces](./Interface), and [concrete classes](./Concrete-Class)
 * Classes can [inherit](./Inheritance) from other classes which allows derived classes to access methods and attributes from the base class
 
