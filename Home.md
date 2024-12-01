@@ -88,13 +88,13 @@ This wiki breaks down terms and concepts that were learned in CMPS 2143 - OOP wi
 ### [**Polymorphism:**](./Polymorphism)
 > The ability of different classes to be treated as instances of the same class through inheritance, typically realized through function overriding.
 
-### [**Private Keyword:**](./Private-Keyword)
+### [**Private Keyword:**](./Access-Modifiers)
 > An access specifier that makes a member within a class that is only accessible within the class it is declared.
 
-### [**Protected Keyword:**](./Protected-Keyword)
+### [**Protected Keyword:**](./Access-Modifiers)
 > An access specifier that makes a member within a class inaccessible from outside the class but accessible by derived classes and friend classes.
 
-### [**Public Keyword:**](./Public-Keyword)
+### [**Public Keyword:**](./Access-Modifiers)
 > An access specifier that makes a member within a class accessible from any other part of the program.
 
 ### [**SOLID Principles:**](./SOLID-Principles)
