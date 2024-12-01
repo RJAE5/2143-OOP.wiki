@@ -4,6 +4,7 @@ Access modifiers (aka access specifiers) are keywords used within a struct or a 
 * `protected`
 * `private`
 
+<img src="https://logicmojo.com/assets/dist/new_pages/images/EncapsulationCppAS.png" width="500">
 
 ### _Public Keyword_
 The `public` keyword dictates that any other part of the program has complete access to that particular section. Any variables or functions residing within this section are accessible to other functions.
