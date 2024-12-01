@@ -12,7 +12,7 @@ The `public` keyword dictates that any other part of the program has complete ac
 The `protected` keyword is generally used to ensure only derived classes or the class itself have access to that particular section.
 
 ### _Private Keyword_
-The `private` keyword stops any and all outside access to that particular section. Any variables or functions residing within this section are accessible **only** to the class itself.
+The `private` keyword stops any and all outside access to that particular section. Any variables or functions residing within this section are accessible **only** to the class itself. The only exception is the [friend keyword](./Friend-Keyword) which can allow certain functions or derived classes to access private members.
 
 ### Example
 The following showcases what can and cannot be accessed from within and outside the class
@@ -46,7 +46,7 @@ int main()
 When inheriting using the `public` access modifier, the derived class will keep all access controls the same. That is:
 * Public members from the base class stay public when accessed via the derived class
 * Protected members from the base class stay protected when accessed via the derived class
-* Private members from the base class are still inaccessible via the derived the class.
+* Private members from the base class are still inaccessible via the derived class.
 
 ```cpp
 class Base
@@ -71,7 +71,7 @@ class Derived: public Base
 When inheriting using the `protected` access modifier, the derived class will only change public members from the base class to protected, that is
 * Public members from the base class are now protected when accessed via the derived class
 * Protected members from the base class stay protected when accessed via the derived class
-* Private members from the base class are still inaccessible via the derived the class.
+* Private members from the base class are still inaccessible via the derived class.
 
 ```cpp
 class Derived: protected Base
@@ -86,7 +86,7 @@ class Derived: protected Base
 When inheriting using the `private` access modifier, the derived class will change all protections from the base class to private, that is
 * Public members from the base class are now inaccessible when accessing the derived class
 * Protected members from the base class are now inaccessible when accessing the derived class
-* Private members from the base class are still inaccessible via the derived the class.
+* Private members from the base class are still inaccessible via the derived class.
 
 ```cpp
 class Derived: protected Base
