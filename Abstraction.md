@@ -28,7 +28,7 @@ public:
       {std::cout << "Red\n";}
 };
 ```
-> Code from geeksforgeeks.org
+> Code adapted from [geeksforgeeks.org](https://www.geeksforgeeks.org/abstraction-in-cpp/)
 
 ### Important Notes
 Abstraction helps the user avoid writing the low-level code, avoids duplicate and redundant code, helps increase security of an application, and reduces complexity.
