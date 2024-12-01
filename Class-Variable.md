@@ -37,6 +37,6 @@ int main()
 ```
 > Code from https://github.com/rugbyprof/2143-Object-Oriented-Programming/wiki/Static-Keyword 
 
-## _**Sources:**_
+### _**Sources:**_
 1) https://www.geeksforgeeks.org/static-keyword-cpp/
 2) https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/static-classes-and-static-class-members
