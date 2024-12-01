@@ -12,21 +12,20 @@ In this class representing a vehicle, abstraction is used via hiding the unneces
 class Vehicle
 {
 private:
-        void piston()
-        {std::cout << "4 piston\n";}
+     void piston()
+     {std::cout << "4 piston\n";}
 
-        void factoryWhoMade()
-        {std::cout << "OKC Assembly\n";}
+      void factoryWhoMade()
+      {std::cout << "OKC Assembly\n";}
 public:
-        void company()
-        {std::cout << "Ford\n"}
+      void company()
+      {std::cout << "Ford\n"}
 
-        void model()
-        {std::cout << "SIMPLE\n";}
+      void model()
+      {std::cout << "SIMPLE\n";}
 
-        void color()
-        {std::cout << "Red\n";}
-
+      void color()
+      {std::cout << "Red\n";}
 };
 ```
 > Code from geeksforgeeks.org
