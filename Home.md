@@ -23,7 +23,7 @@ This wiki breaks down terms and concepts that were learned in CMPS 2143 - OOP wi
 > Variables in a class declared using the [static keyword](./Static-Keyword), which exist independently of instances of the class, and are shared across all instances
 
 ### [**Collections:**](./Collections)
-> Data structures or containers that hold multiple elements, typically of the same type.
+> 
 
 ### [**Concrete Class:**](./Concrete-Class)
 > A class where all methods have a definition. This type of class can be instantiated directly.
@@ -44,13 +44,13 @@ This wiki breaks down terms and concepts that were learned in CMPS 2143 - OOP wi
 > The concept of stopping errors from fatally ending your program, typically consisting of the steps "try", "catch", and "throw".
 
 ### [**File I/O:**](./File-IO)
-> The concept of reading in from and outputting to a file
+> The concept of reading in from and outputting to a file.
 
 ### [**Friend Keyword:**](./Friend-Keyword)
-> A keyword that allows specific functions to access private attributes of an object
+> A keyword that allows specific functions to access private attributes of an object.
 
 ### [**Generics and Templates:**](./Generics-and-Templates)
-> The idea of letting different types (including user-defined ones) be used as parameters to [methods](./method), classes, and [interfaces](./interface).
+> 
 
 ### [**Inheritance:**](./Inheritance)
 > The mechanism by which one class (derived class) inherits the properties and behaviors of another class (base class).
@@ -77,7 +77,7 @@ This wiki breaks down terms and concepts that were learned in CMPS 2143 - OOP wi
 > An instance of a class that has state.
 
 ### [**Object Relationships:**](./Object-Relationships)
-> Association, aggregation, composition
+> 
 
 ### [**Object-Oriented Design Principles:**](./Object-Oriented-Design-Principles)
 > The broad list of concepts and principles which define object-oriented programming.
