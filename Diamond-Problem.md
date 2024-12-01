@@ -66,7 +66,7 @@ Typically there are 3 main ways to solve the diamond problem:
 * Use virtual inheritance by preceding the inheritance [access modifier](./Access-Modifiers) with the [virtual keyword](./Virtual-Keyword).
 
 ### Example using Virtual Inheritance
-The virtual keyword in class B and class C ensures that both classes share the same instance of class A. This prevents D from having two copies of A.
+The virtual keyword in class `B` and class `C` ensures that both classes share the same instance of class `A`. This prevents `D` from having two copies of `A`.
 ```cpp
 #include <iostream>
 
