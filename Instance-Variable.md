@@ -56,7 +56,7 @@ a2's y: B
 ```
 
 ### Important Notes
-* Instance variables are derived from attributes which are defined in the class.
+* Instance variables are derived from attributes which are declared in the class.
 * Each object has their own set of instance variables in which they manage.
      * Unless the attribute is a [class variable](./Class-Variable).
 
