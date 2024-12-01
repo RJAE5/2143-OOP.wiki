@@ -25,6 +25,9 @@ This wiki breaks down terms and concepts that were learned in CMPS 2143 - OOP wi
 ### [**Collections:**](./Collections)
 > Data structures or containers that hold multiple elements, typically of the same type.
 
+### [**Concrete Class:**](./Concrete-Class)
+> A class where all methods have a definition. This type of class can be instantiated directly.
+
 ### [**Composition:**](./Composition)
 > The use of an object of one class as a member of another class, indicating a "has-a" relationship.
 
