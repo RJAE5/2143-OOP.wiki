@@ -37,6 +37,10 @@ int main()
 ```
 > Code from https://github.com/rugbyprof/2143-Object-Oriented-Programming/wiki/Static-Keyword 
 
+### Important Notes
+* Static class variables only exist once, no matter how many instances of the class there are
+* Each instance shares this single copy, and if it is manipulated, it is changed for all instances globally
+
 ### _**Sources:**_
 1) https://www.geeksforgeeks.org/static-keyword-cpp/
 2) https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/static-classes-and-static-class-members
