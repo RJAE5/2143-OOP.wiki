@@ -153,7 +153,7 @@ int main()
 The Observer Pattern, a behavioral design pattern, that defines a one-to-many dependency between objects, meaning that when one object (the subject) changes its state, all its dependents (observers) are notified and updated automatically. 
 
 ### Example
-```
+```cpp
 // Observer interface
 class Observer 
 {
