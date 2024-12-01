@@ -33,7 +33,7 @@ Vector elements using iterator:
 ```
 
 ### Important Notes
-* Iterators can be custom made but using the STL iterators for containers has added functionality
+* Iterators can be custom made but using the STL iterators for containers has added functionality.
 
 
 ### _**Sources:**_
