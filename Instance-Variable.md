@@ -1,5 +1,5 @@
 ## Instance Variables
-When a [class](./Class) is instantiated, the [object](./Object) gets a set of [attributes](./Attributes) from the class definition for itself known as **Instance Variables**. The object has free reign over this set of variables and they have their own unique spot reserved in memory specifically for this instance. If one particular instance's variables were to change, they would only change for that instance and no other object within the program. This does come with the exception of [class variables](./Class-Variable).
+When a [class](./Class) is instantiated, the [object](./Object) gets a set of [attributes](./Attributes) from the class definition for itself known as **Instance Variables**. The object has free reign over this set of variables and they have their own unique spot reserved in memory specifically for this instance. If one particular instance's variables were to change, they would only change for that instance and no other object within the program. This does come with the exception of [class variables](./Class-Variable) which are shared amongst all instances.
 
 ### Example
 ```cpp
