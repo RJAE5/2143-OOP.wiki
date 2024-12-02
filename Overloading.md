@@ -55,8 +55,8 @@ String: Hello!
 ```
 
 ### Important Notes
-* Overloading does NOT depend on return type, solely on input parameter matching
-* Function overloading improves versatility, readability, and reuse
+* Overloading does NOT depend on return type, solely on input parameter matching.
+* Function overloading improves versatility, readability, and reuse.
 
 ### _**Sources:**_
 1) https://www.geeksforgeeks.org/function-overloading-c/
