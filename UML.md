@@ -66,6 +66,9 @@ The following deployment diagram represents the overall deployment of a Book Clu
 <img src="https://www.uml-diagrams.org/deployment-diagrams/deployment-diagram-overview-specification.png" width="500">
 
 ### Important Notes
+* UML provides a standardized way of communicating expectations and outcomes for software.
+* There is a large variety of UML diagrams for almost every particular need.
+* In OOP, UML can help visualize the complex interactions that occur between objects.
 
 ### _**Sources:**_
 1) https://cdn-proxy.slickplan.com/wp-content/uploads/2023/10/5_uml.png
