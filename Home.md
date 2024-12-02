@@ -61,6 +61,9 @@ This wiki breaks down terms and concepts that were learned in CMPS 2143 - OOP wi
 ### [**Instance Variable:**](./Instance-Variable)
 > The unique set of [attributes](./Attributes) that the instance of a class gets to manage.
 
+### [**Instantiate**](./Instantiate)
+>
+
 ### [**Interface:**](./Interface)
 > A class containing only pure virtual functions.
 
@@ -91,6 +94,9 @@ This wiki breaks down terms and concepts that were learned in CMPS 2143 - OOP wi
 ### [**Overloading:**](./Overloading)
 > Providing multiple definitions for the same function name, distinguished by parameter types or numbers.
 
+### [**Overriding:**](./Overriding)
+>
+
 ### [**Polymorphism:**](./Polymorphism)
 > The ability of different classes to be treated as instances of the same class through inheritance, typically realized through function overriding.
 
@@ -117,7 +123,7 @@ This wiki breaks down terms and concepts that were learned in CMPS 2143 - OOP wi
 ### [**Testing in OOP:**](./Testing-in-OOP)
 > The process to ensure all of the objects interact with one another as they should.
 
-### [**UML Diagrams:**](./UML-Diagrams)
+### [**Unified Modeling Language (UML)**](./UML)
 > A way of visualizing systems and software simply via the use of Unified Modeling Language (UML)
 
 ### [**Virtual Keyword:**](./Virtual-Keyword)
