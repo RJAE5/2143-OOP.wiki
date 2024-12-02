@@ -140,6 +140,6 @@ public:
 * Using SOLID principles allows developers to create code this is more modular, scalable, maintainable, and readable
 
 ### _**Sources:**_
-1) ChatGPT
+1) [ChatGPT](chat.openai.com)
 2) https://www.digitalocean.com/community/conceptual-articles/s-o-l-i-d-the-first-five-principles-of-object-oriented-design
 3) https://www.geeksforgeeks.org/solid-principle-in-programming-understand-with-real-life-examples/
