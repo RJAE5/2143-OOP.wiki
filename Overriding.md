@@ -14,6 +14,7 @@ public:
 class B : public A
 {
 public:
+    // Fulfilling the virtual/override contract
     void show() override
     {std::cout << "Showing from B!" << std::endl;}
 };
