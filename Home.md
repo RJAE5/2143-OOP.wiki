@@ -23,7 +23,7 @@ This wiki breaks down terms and concepts that were learned in CMPS 2143 - OOP wi
 > Variables in a class declared using the [static keyword](./Static-Keyword), which exist independently of instances of the class, and are shared across all instances
 
 ### [**Collections:**](./Collections)
-> 
+> A set of data structures provided by the Standard Template Library (STL), such as vectors, lists, sets, and maps, that store and organize data efficiently for various operations.
 
 ### [**Concrete Class:**](./Concrete-Class)
 > A class where all methods have a definition. This type of class can be instantiated directly.
@@ -53,7 +53,7 @@ This wiki breaks down terms and concepts that were learned in CMPS 2143 - OOP wi
 > A keyword that allows specific functions to access private attributes of an object.
 
 ### [**Generics and Templates:**](./Generics-and-Templates)
-> 
+> Generics are implemented using templates, which allow functions and classes to operate with any data type.
 
 ### [**Inheritance:**](./Inheritance)
 > The mechanism by which one class (derived class) inherits the properties and behaviors of another class (base class).
@@ -62,7 +62,7 @@ This wiki breaks down terms and concepts that were learned in CMPS 2143 - OOP wi
 > The unique set of [attributes](./Attributes) that the instance of a class gets to manage.
 
 ### [**Instantiate**](./Instantiate)
->
+> To create an instance or object of a class; to give it state.
 
 ### [**Interface:**](./Interface)
 > A class containing only pure virtual functions.
@@ -83,7 +83,7 @@ This wiki breaks down terms and concepts that were learned in CMPS 2143 - OOP wi
 > An instance of a class that has state.
 
 ### [**Object Relationships:**](./Object-Relationships)
-> 
+> How different objects interact or are connected, including associations, aggregation, and dependency, which define how objects collaborate and share responsibilities within a system.
 
 ### [**Object-Oriented Design Principles:**](./Object-Oriented-Design-Principles)
 > The broad list of concepts and principles which define object-oriented programming.
@@ -95,7 +95,7 @@ This wiki breaks down terms and concepts that were learned in CMPS 2143 - OOP wi
 > Providing multiple definitions for the same function name, distinguished by parameter types or numbers.
 
 ### [**Overriding:**](./Overriding)
->
+> The process of providing a new implementation for a virtual function in a derived class, which replaces the base class's version.
 
 ### [**Polymorphism:**](./Polymorphism)
 > The ability of different classes to be treated as instances of the same class through inheritance, typically realized through function overriding.
