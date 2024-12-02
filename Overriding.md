@@ -40,7 +40,7 @@ Showing from B!
 * The `override` keyword is fulfilling the "contract" that the `virtual` keyword started in the base class.
 * While `virtual` is absolutely necessary for runtime polymorphism, the `override` keyword is more for readability.
      * It is not always necessary to specify that you are overriding a function.
-     * However, if you use the `override` keyword on a function that does not have a virtual counterpart, the program will not compile.
+     * However, if you use the `override` keyword on a function that does not have a `virtual` counterpart, the program will not compile.
 
 ### Sources:
 1) https://en.cppreference.com/w/cpp/language/override
