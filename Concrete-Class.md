@@ -1,5 +1,5 @@
 ## Concrete Class
-A type of [class](./Class) within OOP that has all [methods](./Method) defined, and subsequently can be instantiated to create an [object](./Object). That is, no use of any pure virtual functions which are used to make [abstract classes](./Abstract-Class) and [interfaces](./Interface).
+A type of [class](./Class) within OOP that has all [methods](./Method) defined, and subsequently can be instantiated to create an [object](./Object). That is, no use of any [pure virtual](./Virtual-Keyword) functions which are used to make [abstract classes](./Abstract-Class) and [interfaces](./Interface).
 
 ### Example
 In this example, a concrete class named `Concrete` is established and instantiated in `main`, which is the primary use of concrete classes.
@@ -7,7 +7,7 @@ In this example, a concrete class named `Concrete` is established and instantiat
 class Concrete
 {
     float cost;
-    string brand;
+    std::string brand;
     int cureHours;
 
 public:
