@@ -41,7 +41,7 @@ int main()
 }
 ```
 
-## Access Modifiers in Inheritance
+## Access Modifiers in [Inheritance](./Inheritance)
 
 ### _Public Inheritance_
 When inheriting using the `public` access modifier, the derived class will keep all access controls the same. That is:
