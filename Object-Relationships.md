@@ -22,11 +22,12 @@ This is a relationship where one object depends on another for functionality, of
 This can be described as the "Depends-On" relationship.
 
 ### Composition & Inheritance
-See [Composition](./Composition)
-See [Inheritance](./Inheritance)
+See [Composition](./Composition).
+
+See [Inheritance](./Inheritance).
 
 ### Important Notes
-* Other than the widely used composition and inheritance, there are 3 main object reltionships:
+* Other than the widely used composition and inheritance, there are 3 main object relationships:
      * Association
      * Aggregation
      * Dependency
