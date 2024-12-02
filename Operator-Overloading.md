@@ -32,6 +32,7 @@ int main() {
     return 0;
 }
 ```
+> Code adapted from ChatGPT
 
 ### Important Notes
 * Operator overloading allows the normal operators (`+`,`-`, etc.) to be used with custom user-defined types
