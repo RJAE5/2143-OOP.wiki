@@ -50,3 +50,7 @@ This stops any class that contains a PV function from being instantiated directl
 * The `virtual` keyword is necessary for runtime polymorphism.
 * Declaring a virtual function is similar to a "contract" stating that the function likely will get overridden down the inheritance chain.
 * Pure virtual functions are the defining factor of abstract classes and interfaces, and force derived classes to implement those function bodies.
+
+### _**Sources:**_
+1) https://www.geeksforgeeks.org/virtual-function-cpp/
+2) https://learn.microsoft.com/en-us/cpp/cpp/virtual-functions?view=msvc-170
